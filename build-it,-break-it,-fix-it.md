@@ -1,6 +1,7 @@
-# resources
+# [build it, break it](https://bibinlp.umiacs.umd.edu/sharedtask.html) resources
 
 ## nlp models
+* [NLP's Clever Hans Moment](https://bheinzerling.github.io/post/clever-hans/)
 * [Right for the Wrong Reasons: Diagnosing Syntactic Heuristics in Natural Language Inference](https://arxiv.org/abs/1902.01007)
   * A machine learning system can score well on a given test set by relying on heuristics that are effective for frequent example types but break down in more challenging cases. 
 * [Probing Neural Network Comprehension of Natural Language Arguments](https://arxiv.org/abs/1907.07355)
@@ -8,7 +9,7 @@
 * [the Chinese Room Argument](https://plato.stanford.edu/entries/chinese-room/)
   * did a model really learn intent/understanding or just able to fool by learning heuristics/cues?
 * [Clever Hans](https://en.wikipedia.org/wiki/Clever_Hans)
-* 
+* [NLP’s generalization problem, and how researchers are tackling it - Blog](https://thegradient.pub/frontiers-of-generalization-in-natural-language-processing/)
 
 
 ## software dev
